@@ -1,0 +1,204 @@
+[
+  { "q": "15 + 18 = ?", "options": ["33", "32", "43", "23"], "answer": "33" },
+  {
+    "q": "Hot is to Cold as Fast is to...",
+    "options": ["Slow", "Quick", "Stop", "Run"],
+    "answer": "Slow"
+  },
+  {
+    "q": "Correct spelling:",
+    "options": ["Accommodate", "Acommodate", "Accomodate", "Acomodate"],
+    "answer": "Accommodate"
+  },
+  { "q": "48 / 6 = ?", "options": ["8", "7", "6", "9"], "answer": "8" },
+  {
+    "q": "Which does NOT belong?",
+    "options": ["Apple", "Carrot", "Banana", "Grape"],
+    "answer": "Carrot"
+  },
+  {
+    "q": "I left _____ jacket at home.",
+    "options": ["my", "mine", "me", "I"],
+    "answer": "my"
+  },
+  {
+    "q": "(5 x 4) + 3 = ?",
+    "options": ["23", "20", "35", "12"],
+    "answer": "23"
+  },
+  {
+    "q": "Synonym for 'Happy':",
+    "options": ["Joyful", "Sad", "Angry", "Tired"],
+    "answer": "Joyful"
+  },
+  { "q": "100 - 37 = ?", "options": ["63", "73", "53", "67"], "answer": "63" },
+  {
+    "q": "The dog wagged _____ tail.",
+    "options": ["its", "it's", "its'", "it"],
+    "answer": "its"
+  },
+  {
+    "q": "Which is a prime number?",
+    "options": ["7", "4", "9", "10"],
+    "answer": "7"
+  },
+  {
+    "q": "Antonym for 'Begin':",
+    "options": ["End", "Start", "Go", "Play"],
+    "answer": "End"
+  },
+  { "q": "9 x 8 = ?", "options": ["72", "81", "64", "56"], "answer": "72" },
+  {
+    "q": "Correct spelling:",
+    "options": ["Receive", "Recieve", "Receve", "Receiv"],
+    "answer": "Receive"
+  },
+  {
+    "q": "Which does NOT belong?",
+    "options": ["Car", "Bus", "Train", "Tree"],
+    "answer": "Tree"
+  },
+  { "q": "25 + 46 = ?", "options": ["71", "61", "81", "70"], "answer": "71" },
+  {
+    "q": "Bird is to Fly as Fish is to...",
+    "options": ["Swim", "Walk", "Run", "Jump"],
+    "answer": "Swim"
+  },
+  {
+    "q": "They _____ going to the store.",
+    "options": ["are", "is", "am", "be"],
+    "answer": "are"
+  },
+  { "q": "64 / 8 = ?", "options": ["8", "7", "9", "6"], "answer": "8" },
+  {
+    "q": "Synonym for 'Large':",
+    "options": ["Big", "Small", "Tiny", "Little"],
+    "answer": "Big"
+  },
+  {
+    "q": "(10 / 2) x 5 = ?",
+    "options": ["25", "10", "5", "50"],
+    "answer": "25"
+  },
+  {
+    "q": "Correct spelling:",
+    "options": ["Separate", "Seperate", "Seprate", "Seperat"],
+    "answer": "Separate"
+  },
+  {
+    "q": "Which does NOT belong?",
+    "options": ["Shirt", "Pants", "Shoe", "Book"],
+    "answer": "Book"
+  },
+  { "q": "120 - 45 = ?", "options": ["75", "85", "65", "95"], "answer": "75" },
+  {
+    "q": "Antonym for 'Strong':",
+    "options": ["Weak", "Hard", "Tough", "Solid"],
+    "answer": "Weak"
+  },
+  {
+    "q": "She is taller _____ him.",
+    "options": ["than", "then", "that", "this"],
+    "answer": "than"
+  },
+  { "q": "7 x 7 = ?", "options": ["49", "42", "56", "35"], "answer": "49" },
+  {
+    "q": "Sun is to Day as Moon is to...",
+    "options": ["Night", "Star", "Sky", "Dark"],
+    "answer": "Night"
+  },
+  {
+    "q": "Correct spelling:",
+    "options": ["Occur", "Ocur", "Occure", "Ocuur"],
+    "answer": "Occur"
+  },
+  { "q": "81 / 9 = ?", "options": ["9", "8", "7", "10"], "answer": "9" },
+  {
+    "q": "Which does NOT belong?",
+    "options": ["Circle", "Square", "Triangle", "Red"],
+    "answer": "Red"
+  },
+  {
+    "q": "I have _____ siblings.",
+    "options": ["two", "too", "to", "tow"],
+    "answer": "two"
+  },
+  { "q": "(8 + 4) / 3 = ?", "options": ["4", "3", "5", "6"], "answer": "4" },
+  {
+    "q": "Synonym for 'Quick':",
+    "options": ["Fast", "Slow", "Steady", "Still"],
+    "answer": "Fast"
+  },
+  {
+    "q": "200 - 88 = ?",
+    "options": ["112", "122", "102", "118"],
+    "answer": "112"
+  },
+  {
+    "q": "Correct spelling:",
+    "options": ["Until", "Untill", "Entil", "Entill"],
+    "answer": "Until"
+  },
+  {
+    "q": "Which is an even number?",
+    "options": ["14", "15", "17", "19"],
+    "answer": "14"
+  },
+  {
+    "q": "Antonym for 'Rich':",
+    "options": ["Poor", "Wealthy", "Affluent", "Money"],
+    "answer": "Poor"
+  },
+  {
+    "q": "We _____ won the game!",
+    "options": ["have", "has", "had", "having"],
+    "answer": "have"
+  },
+  { "q": "11 x 6 = ?", "options": ["66", "60", "72", "55"], "answer": "66" },
+  {
+    "q": "Pen is to Write as Knife is to...",
+    "options": ["Cut", "Eat", "Fork", "Sharp"],
+    "answer": "Cut"
+  },
+  {
+    "q": "Correct spelling:",
+    "options": ["A lot", "Alot", "Allot", "A lott"],
+    "answer": "A lot"
+  },
+  { "q": "144 / 12 = ?", "options": ["12", "11", "13", "14"], "answer": "12" },
+  {
+    "q": "Which does NOT belong?",
+    "options": ["Dog", "Cat", "Fish", "Chair"],
+    "answer": "Chair"
+  },
+  {
+    "q": "He went _____ the park.",
+    "options": ["to", "too", "two", "toe"],
+    "answer": "to"
+  },
+  {
+    "q": "(3 x 3) + (4 x 4) = ?",
+    "options": ["25", "24", "14", "18"],
+    "answer": "25"
+  },
+  {
+    "q": "Synonym for 'Smart':",
+    "options": ["Intelligent", "Dumb", "Slow", "Foolish"],
+    "answer": "Intelligent"
+  },
+  {
+    "q": "50 + 75 = ?",
+    "options": ["125", "115", "135", "105"],
+    "answer": "125"
+  },
+  {
+    "q": "Antonym for 'Light':",
+    "options": ["Dark", "Bright", "Sun", "Day"],
+    "answer": "Dark"
+  },
+  {
+    "q": "Correct spelling:",
+    "options": ["Tomorrow", "Tommorrow", "Tomorow", "Tommorow"],
+    "answer": "Tomorrow"
+  }
+]
